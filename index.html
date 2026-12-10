@@ -71,9 +71,11 @@ footer { margin-top: 44px; color: var(--muted); font-size: .9rem; }
 
   <h2>How I work</h2>
   <ul class="how">
-    <li>Claude Code is my daily driver. I plan the work, then run agents in parallel on their own branches and review what they ship.</li>
-    <li>Tests gate everything. Nothing deploys until the whole suite is green, which is how one person keeps a 10,000-test platform moving fast.</li>
-    <li>AI that touches real people drafts first and confirms before it acts, with every change read back.</li>
+    <li><b>AI-native workflow.</b> Claude Code in tmux is my daily driver: I plan the work, run agents in parallel on their own git worktrees and review what they ship. OpenCode with local models (LM Studio) for private work, and Venice for image and video models.</li>
+    <li><b>Tests gate everything.</b> Nothing deploys until the whole suite is green, which is how one person keeps a 10,000-test platform moving fast.</li>
+    <li><b>Reliability.</b> Heartbeat monitoring on every scheduled job, alerts that fail loud in Slack, zero-downtime deploys and encrypted offsite backups.</li>
+    <li><b>Security.</b> Regular pentests and security audits across all my apps. Secrets live in a keyring, never in code. Cloudflare in front (CDN, WAF, Turnstile) and a strict content security policy.</li>
+    <li><b>Safe AI actions.</b> AI that touches real people drafts first and confirms before it acts, with every change read back.</li>
   </ul>
 
   <h2>Experience</h2>
