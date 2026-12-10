@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kelly Correia · AI and Backend Engineer</title>
+<meta name="description" content="Kelly Correia, AI and backend engineer in Portland, Oregon. Production AI agents, MCP servers and integrations.">
+<meta property="og:title" content="Kelly Correia · AI and Backend Engineer">
+<meta property="og:description" content="Production AI agents, MCP servers and integrations. Portland, Oregon.">
+<meta property="og:url" content="https://kellycorreia.com/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231f4e79'/><text x='16' y='22' font-size='15' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'>KC</text></svg>">
+<style>
+:root { --accent: #1f4e79; --ink: #1d1d1d; --muted: #5a5f66; --line: #e3e8ee; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Helvetica Neue", Arial, sans-serif; color: var(--ink); line-height: 1.55; background: #fbfcfd; }
+main { max-width: 780px; margin: 0 auto; padding: 48px 24px 64px; }
+h1 { font-size: 2.3rem; margin: 0; letter-spacing: -.02em; }
+.headline { color: var(--accent); font-weight: 600; font-size: 1.15rem; margin: 4px 0 10px; }
+.links { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: .95rem; margin-bottom: 22px; }
+a { color: var(--accent); }
+.btn { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; padding: 8px 16px; border-radius: 6px; font-weight: 600; }
+.intro { font-size: 1.06rem; margin: 18px 0 8px; }
+h2 { font-size: .85rem; text-transform: uppercase; letter-spacing: .1em; color: var(--accent); border-bottom: 1px solid var(--line); padding-bottom: 6px; margin: 38px 0 14px; }
+.job { margin-bottom: 22px; }
+.jh { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: baseline; }
+.jh b { font-size: 1.05rem; }
+.when { color: var(--muted); font-size: .9rem; }
+.role { font-style: italic; color: var(--muted); margin: 2px 0 6px; }
+ul { margin: 0; padding-left: 20px; }
+li { margin-bottom: 5px; }
+.stack { color: var(--muted); font-size: .9rem; }
+.projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.card { border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; background: #fff; }
+.card b { display: block; margin-bottom: 2px; }
+.card span { color: var(--muted); font-size: .92rem; }
+table { border-collapse: collapse; }
+td { padding: 4px 14px 4px 0; vertical-align: top; }
+td:first-child { font-weight: 600; white-space: nowrap; }
+footer { margin-top: 44px; color: var(--muted); font-size: .9rem; }
+@media (max-width: 560px) { h1 { font-size: 1.9rem; } td:first-child { white-space: normal; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Kelly Correia</h1>
+  <div class="headline">AI and Backend Engineer · production agents, MCP, integrations</div>
+  <div class="links">
+    <span>Portland, OR (open to relocation)</span>
+    <a href="#contact" id="mail">Email</a>
+    <a href="https://www.linkedin.com/in/kelly-t-correia/">LinkedIn</a>
+    <a href="https://github.com/onchainexpat">GitHub</a>
+  </div>
+  <a class="btn" href="Kelly_Correia_Resume.pdf">Download resume (PDF)</a>
+
+  <p class="intro">I build AI agents that real people rely on every day. For the last six months I've built and run the entire software stack of Portland's first indoor padel club on my own: an AI concierge on WhatsApp, SMS and phone, about 160 MCP tools that let non-technical staff run the business from Claude, and a 10,000-test Python platform. I work best in a small team where people and AI agents build together.</p>
+
+  <h2>Selected work</h2>
+  <div class="projects">
+    <a class="card" href="https://foundrypadel.com" style="text-decoration:none;color:inherit"><b>Foundry Padel</b><span>Kumi, the club's AI concierge, plus every system behind the club</span></a>
+    <a class="card" href="https://github.com/onchainexpat/openpadel" style="text-decoration:none;color:inherit"><b>openPadel</b><span>Open-source, agent-run club management platform (MIT)</span></a>
+    <a class="card" href="https://padelmaps.org" style="text-decoration:none;color:inherit"><b>PadelMaps</b><span>Global directory of 12,600+ padel clubs</span></a>
+    <a class="card" href="https://www.npmjs.com/package/x402-wallet-mcp" style="text-decoration:none;color:inherit"><b>x402-wallet-mcp</b><span>USDC wallet as an MCP server, so agents can pay for APIs</span></a>
+  </div>
+
+  <h2>Experience</h2>
+
+  <div class="job">
+    <div class="jh"><b>Foundry Padel</b><span class="when">Jun 2026 to present</span></div>
+    <div class="role">Lead Engineer, AI and Platform (contract) · Portland, OR</div>
+    <ul>
+      <li>Built <b>Kumi</b>, an AI concierge serving the club's 1,200+ players over WhatsApp, SMS and voice: tool-using Claude agent with a knowledge base, staff escalation in Slack, consent gates and deterministic opt-out.</li>
+      <li>Designed a <b>custom Claude connector</b> (OAuth 2.1 with dynamic client registration and rotating refresh tokens) exposing about 160 tools. Every write is draft, confirm, then read back.</li>
+      <li>Shipped a <b>public MCP server</b> listed in the MCP Registry, plus a Stripe-paid agent booking flow.</li>
+      <li>Own a Python, FastAPI and Postgres codebase of about 211k lines with <b>about 10,000 tests</b> that gate every deploy, and 100+ scheduled jobs with heartbeat monitoring.</li>
+      <li>Moved production to a dedicated server with <b>8 minutes of agent downtime</b>.</li>
+      <li>Reverse-engineered the booking platform's APIs to automate tournaments, clinics, open matches and memberships, saving staff hours every week.</li>
+      <li>Built the marketing site and the systems behind the Foundry Open: registration, waitlist, live scores to TVs and a YouTube live stream.</li>
+      <li>Designed the club's network and a Home Assistant hub tying door access, lights and TVs to bookings.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="jh"><b>openPadel (open source)</b><span class="when">Oct 2026 to present</span></div>
+    <div class="role">Creator</div>
+    <ul>
+      <li>Agent-run club management platform: bookings, payments, memberships, clinics, levels, member and staff apps, CLI and MCP endpoint. 537 commits and about 1,770 tests in six weeks.</li>
+      <li class="stack">TypeScript, Node, Hono, Postgres, Kysely, Zod, MCP SDK, Preact PWAs, Docker</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="jh"><b>PadelMaps and x402 agent APIs</b><span class="when">2025 to present</span></div>
+    <div class="role">Founder and sole engineer</div>
+    <ul>
+      <li>padelmaps.org: global directory of 12,600+ padel clubs in three languages, with automated data pipelines and outreach.</li>
+      <li>72 pay-per-call APIs for AI agents on the x402 protocol (USDC on Base), and x402-wallet-mcp on npm.</li>
+      <li class="stack">Python, FastAPI, Postgres, React, Cloudflare, nginx, GitHub Actions</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="jh"><b>Converge Technology Group, ZkBlocks and Web3 work</b><span class="when">2017 to 2025</span></div>
+    <div class="role">Owner, Technical Product Manager, engineer</div>
+    <ul>
+      <li>Converge (2017 to 2025): Ethereum validator staking service, a 100-GPU mining operation and early proof-of-stake nodes.</li>
+      <li>ZkBlocks (2021 to 2023): led product from a bridge app to a full crypto wallet.</li>
+      <li>Gasless onchain apps with account abstraction, an autonomous x402 agent built in four days, and Noir privacy research on Aztec.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="jh"><b>Mentor Graphics (now Siemens EDA)</b><span class="when">2012 to 2017</span></div>
+    <div class="role">QA Test Engineer, previously MECOP intern · Wilsonville, OR</div>
+    <ul>
+      <li>Built and owned a 300-case automated test suite for Calibre RET, plus the test harness and debugging tools used across QA.</li>
+    </ul>
+  </div>
+
+  <h2>Skills</h2>
+  <table>
+    <tr><td>AI and agents</td><td>Claude API and Agent SDK, Claude Code, MCP servers, tool design with human confirmation, evals, local LLMs, voice agents</td></tr>
+    <tr><td>Backend</td><td>Python (FastAPI, Pydantic, SQLModel), TypeScript and Node, Postgres, webhooks and API integrations</td></tr>
+    <tr><td>Integrations</td><td>Twilio, Slack, Stripe, Square, Klaviyo, Resend, Home Assistant, UniFi</td></tr>
+    <tr><td>Infrastructure</td><td>Linux, nginx, systemd, Docker, Cloudflare, DigitalOcean, GitHub Actions</td></tr>
+  </table>
+
+  <h2>Education</h2>
+  <p><b>B.S. Electrical and Computer Engineering</b>, Oregon State University · 2012</p>
+
+  <footer id="contact">Get in touch: <a href="#" id="mail2">email</a> · <a href="https://www.linkedin.com/in/kelly-t-correia/">LinkedIn</a></footer>
+</main>
+<script>
+// Email is assembled in the browser so simple scrapers don't collect it.
+(function(){var a=['kellycorreia','pm.me'].join('@');['mail','mail2'].forEach(function(id){var e=document.getElementById(id);e.href='mailto:'+a;e.textContent=a;});})();
+</script>
+</body>
+</html>
