@@ -64,8 +64,8 @@ footer { margin-top: 44px; color: var(--muted); font-size: .9rem; }
     <a class="card" href="https://foundrypadel.com" style="text-decoration:none;color:inherit"><b>Foundry Padel</b><span>Kumi, the club's AI concierge, plus every system behind the club</span></a>
     <a class="card" href="https://github.com/onchainexpat/openpadel" style="text-decoration:none;color:inherit"><b>openPadel</b><span>Open-source, agent-run club management platform (MIT)</span></a>
     <a class="card" href="https://padelmaps.org" style="text-decoration:none;color:inherit"><b>PadelMaps</b><span>Global directory of 12,600+ padel clubs</span></a>
-    <a class="card" href="https://onchainexpat.com/capabilities" style="text-decoration:none;color:inherit"><b>x402 agent APIs</b><span>72 pay-per-call APIs that AI agents pay for in USDC</span></a>
-    <a class="card" href="https://www.npmjs.com/package/x402-wallet-mcp" style="text-decoration:none;color:inherit"><b>x402-wallet-mcp</b><span>USDC wallet as an MCP server, so agents can pay for APIs</span></a>
+    <a class="card" href="https://onchainexpat.com/capabilities" style="text-decoration:none;color:inherit"><b>Agent APIs</b><span>72 paid APIs that AI agents find, call and pay for on their own</span></a>
+    <a class="card" href="https://www.npmjs.com/package/x402-wallet-mcp" style="text-decoration:none;color:inherit"><b>Agent payments over MCP</b><span>npm package that lets AI agents pay for the APIs they use</span></a>
     <a class="card" href="https://www.foundrypadel.com/open" style="text-decoration:none;color:inherit"><b>The Foundry Open</b><span>Tournament systems: registration, waitlist, live scores and stream</span></a>
   </div>
 
@@ -82,7 +82,7 @@ footer { margin-top: 44px; color: var(--muted); font-size: .9rem; }
 
   <div class="job">
     <div class="jh"><b>Foundry Padel</b><span class="when">Jun 2026 to present</span></div>
-    <div class="role">Lead Engineer, AI and Platform (contract) · Portland, OR</div>
+    <div class="role">Lead Engineer, AI and Platform · Portland, OR</div>
     <ul>
       <li>Built <b>Kumi</b>, an AI concierge serving the club's 1,200+ players over WhatsApp, SMS and voice: tool-using Claude agent with a knowledge base, staff escalation in Slack, consent gates and deterministic opt-out.</li>
       <li>Designed a <b>custom Claude connector</b> (OAuth 2.1 with dynamic client registration and rotating refresh tokens) exposing about 160 tools. Every write is draft, confirm, then read back.</li>
@@ -96,39 +96,40 @@ footer { margin-top: 44px; color: var(--muted); font-size: .9rem; }
   </div>
 
   <div class="job">
+    <div class="jh"><b>PadelMaps</b><span class="when">Dec 2024 to present</span></div>
+    <div class="role">Founder and Engineer</div>
+    <ul>
+      <li>Built padelmaps.org, a directory of <b>12,600+ padel clubs</b> in three languages, with automated Playwright data pipelines. 3,800+ commits.</li>
+      <li>Built and run <b>72 paid APIs</b> that AI agents find, call and pay for on their own, with automated monitoring that catches failed calls and payments. Serving real paid volume from outside agents.</li>
+      <li>Published an npm package that lets AI agents make payments through MCP.</li>
+      <li class="stack">Python, FastAPI, SQLModel, Postgres, React, Cloudflare (CDN, R2, Workers), nginx, GitHub Actions</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="jh"><b>Converge Technology Group</b><span class="when">Jun 2017 to Dec 2024</span></div>
+    <div class="role">Software Engineer, freelance · Tualatin, OR</div>
+    <ul>
+      <li>Built backend services, infrastructure and web apps for clients, and shipped my own products from design to production.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="jh"><b>Mentor Graphics (now Siemens EDA)</b><span class="when">Jun 2012 to Jun 2017</span></div>
+    <div class="role">QA Test Engineer, previously QA Engineering Intern · Wilsonville, OR</div>
+    <ul>
+      <li>Built and owned a 300-case automated test suite for Calibre RET, plus the test harness and debugging tools used across QA.</li>
+    </ul>
+  </div>
+
+  <h2>Projects</h2>
+
+  <div class="job">
     <div class="jh"><b>openPadel (open source)</b><span class="when">Oct 2026 to present</span></div>
     <div class="role">Creator</div>
     <ul>
       <li>Agent-run club management platform: bookings, payments, memberships, clinics, levels, member and staff apps, CLI and MCP endpoint. 537 commits and about 1,770 tests in six weeks.</li>
       <li class="stack">TypeScript, Node, Hono, Postgres, Kysely, Zod, MCP SDK, Preact PWAs, Docker</li>
-    </ul>
-  </div>
-
-  <div class="job">
-    <div class="jh"><b>PadelMaps and x402 agent APIs</b><span class="when">2025 to present</span></div>
-    <div class="role">Founder and sole engineer</div>
-    <ul>
-      <li>padelmaps.org: global directory of 12,600+ padel clubs in three languages, with automated data pipelines and outreach.</li>
-      <li>Built and run 72 pay-per-call APIs for AI agents on the x402 protocol (USDC on Base), with automated monitoring that catches failed calls and payments, now serving real paid volume from outside agents. Also published x402-wallet-mcp on npm.</li>
-      <li class="stack">Python, FastAPI, Postgres, React, Cloudflare, nginx, GitHub Actions</li>
-    </ul>
-  </div>
-
-  <div class="job">
-    <div class="jh"><b>Converge Technology Group and Web3 work</b><span class="when">2017 to 2025</span></div>
-    <div class="role">Owner and engineer</div>
-    <ul>
-      <li>Converge (2017 to 2021): Ethereum validator staking service, a 100-GPU mining operation and early proof-of-stake nodes.</li>
-      <li>Freelance crypto engineering (2021 to 2024): infrastructure and onchain development for clients.</li>
-      <li>Gasless onchain apps with account abstraction, an autonomous x402 agent, and Noir privacy research on Aztec.</li>
-    </ul>
-  </div>
-
-  <div class="job">
-    <div class="jh"><b>Mentor Graphics (now Siemens EDA)</b><span class="when">2012 to 2017</span></div>
-    <div class="role">QA Test Engineer, previously MECOP intern · Wilsonville, OR</div>
-    <ul>
-      <li>Built and owned a 300-case automated test suite for Calibre RET, plus the test harness and debugging tools used across QA.</li>
     </ul>
   </div>
 
